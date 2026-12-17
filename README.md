@@ -1,9 +1,15 @@
-# Wish Agent
+# Wish Agent · When should a suggestion stop?
 
-This repository currently holds a project name and this note. There is no implemented agent, model configuration, tool integration or evaluation dataset to install.
+**Concept note** · No application or agent service has been released.
 
-## A useful first example
+Suppose someone asks, “Find me something to do this weekend.” The hardest decision might be which question to ask before proposing an activity.
 
-A request such as “help me find a weekend activity” leaves the location, travel time and budget open. An initial design could show which question the agent asks first, what information changes its suggestion and where it stops before making a reservation.
+| New information | How it should affect the suggestion |
+| --- | --- |
+| I have two hours. | Include round-trip travel in the time budget. |
+| I can spend $20. | Count transport as well as admission. |
+| I like the second option. | Show the details and wait for a separate booking decision. |
 
-That example is a proposed acceptance case. A future implementation should include an input, a reproducible transcript using local fixtures and a clear statement of which actions require confirmation. No API key is needed to review this repository.
+A local exercise could use fictional venues and fixed opening hours. If the chosen event takes 90 minutes and travel takes 20 minutes each way, the proposal exceeds the available time by ten minutes. A useful assistant would show that conflict and keep the reservation untouched.
+
+This is a hand-worked test case. It describes a proposed behavior with no model run, booking integration or measured results.
